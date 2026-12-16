@@ -1,0 +1,31 @@
+{
+  "kind": "youtube#searchListResponse",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "abc123XYZ00"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-01T15:00:00Z",
+        "title": "10 App Ideas Nobody Has Built &amp; You Can",
+        "description": "Receipt splitting, pet care and more.",
+        "channelTitle": "Builders"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "def456XYZ00"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-03T10:00:00Z",
+        "title": "Apps I wish existed",
+        "description": "A list.",
+        "channelTitle": "Makers"
+      }
+    }
+  ]
+}

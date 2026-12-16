@@ -1,0 +1,8 @@
+total duration:       1.204511s
+load duration:        612.3ms
+prompt eval count:    26 token(s)
+prompt eval duration: 98.1ms
+prompt eval rate:     265.04 tokens/s
+eval count:           7 token(s)
+eval duration:        141.7ms
+eval rate:            49.40 tokens/s

@@ -1,0 +1,291 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "author": {
+          "name": {
+            "label": "user"
+          }
+        },
+        "updated": {
+          "label": "2026-11-19T10:38:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.128.0"
+        },
+        "id": {
+          "label": "14809664955"
+        },
+        "title": {
+          "label": "Life made easier"
+        },
+        "content": {
+          "label": "Tab makes it so easy to go out with friends and order different stuff! Sure it\u2019s not perfect and you do have to edit the info it gathers from taking a pic of the receipt, but it\u2019s still quick and easy.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=595068606&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "name": {
+            "label": "user"
+          }
+        },
+        "updated": {
+          "label": "2026-10-30T23:31:54-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "3.128.0"
+        },
+        "id": {
+          "label": "14732532188"
+        },
+        "title": {
+          "label": "Great App Capture needs work"
+        },
+        "content": {
+          "label": "This app is so useful and convenient but the past few times I\u2019ve used the receipt isn\u2019t captured fully and then I have to manually add items which can cause confusion. Overall love how easy it is to use and the concept is great.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=595068606&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "name": {
+            "label": "user"
+          }
+        },
+        "updated": {
+          "label": "2026-10-28T21:55:41-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.128.0"
+        },
+        "id": {
+          "label": "14724355566"
+        },
+        "title": {
+          "label": "Please fix the UI for Pro Max models"
+        },
+        "content": {
+          "label": "The UI isn\u2019t compatible with Pro Max models. I can\u2019t click things on the top or the bottom of my screen because they are next to other buttons on the iPhone (ie the Siri bar at the bottom).",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=595068606&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "name": {
+            "label": "user"
+          }
+        },
+        "updated": {
+          "label": "2026-10-18T16:32:38-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.128.0"
+        },
+        "id": {
+          "label": "14683465243"
+        },
+        "title": {
+          "label": "Unacceptable"
+        },
+        "content": {
+          "label": "I will one shot a more reliable bill splitting app in an afternoon with Claude",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=595068606&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "name": {
+            "label": "user"
+          }
+        },
+        "updated": {
+          "label": "2026-10-04T06:57:59-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.128.0"
+        },
+        "id": {
+          "label": "14626841608"
+        },
+        "title": {
+          "label": "Best App So Far!"
+        },
+        "content": {
+          "label": "One of the best bill splitting apps I\u2019ve used. Note that you need to fold receipts that suggest tip amounts so they don\u2019t get captured in the photo as it messes up the totals. Would def recommend!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=595068606&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "author": {
+          "name": {
+            "label": "user"
+          }
+        },
+        "updated": {
+          "label": "2026-09-29T20:43:33-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "3.128.0"
+        },
+        "id": {
+          "label": "14609543825"
+        },
+        "title": {
+          "label": "Wish you could modify amounts"
+        },
+        "content": {
+          "label": "Would be nice if you could manually modify amounts or add items.  Some resultants double items, so you can\u2019t break out the line.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=595068606&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-10T01:07:05-07:00"
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "id": {
+      "label": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=595068606/sortby=mostrecent/json"
+    }
+  }
+}

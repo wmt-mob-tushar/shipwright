@@ -1,0 +1,17 @@
+{
+  "name": "@shipwright/sessions",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@shipwright/shared": "workspace:*",
+    "@shipwright/store": "workspace:*",
+    "@shipwright/router": "workspace:*",
+    "@shipwright/secrets": "workspace:*",
+    "xstate": "5.33.5",
+    "@shipwright/qa-kit": "workspace:*"
+  }
+}

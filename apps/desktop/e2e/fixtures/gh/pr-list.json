@@ -1,0 +1,25 @@
+[
+  {
+    "number": 7,
+    "title": "Release v0.1.0",
+    "url": "https://github.com/acme-mobile/leafcheck/pull/7",
+    "headRefName": "release/0.1.0",
+    "baseRefName": "main",
+    "isDraft": false,
+    "statusCheckRollup": [
+      { "__typename": "CheckRun", "name": "flutter test", "status": "COMPLETED", "conclusion": "SUCCESS" },
+      { "__typename": "CheckRun", "name": "analyze", "status": "COMPLETED", "conclusion": "SUCCESS" }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "feat(feed): build the feed module",
+    "url": "https://github.com/acme-mobile/leafcheck/pull/5",
+    "headRefName": "feature/feed",
+    "baseRefName": "develop",
+    "isDraft": false,
+    "statusCheckRollup": [
+      { "__typename": "CheckRun", "name": "flutter test", "status": "IN_PROGRESS", "conclusion": "" }
+    ]
+  }
+]

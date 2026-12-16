@@ -1,0 +1,4 @@
+{"type":"init","timestamp":"2026-12-10T09:05:00.000Z","session_id":"9b0e5c11-1d44-4f0a-8e2b-77aa01c3d9e2","model":"gemini-2.5-pro"}
+{"type":"error","timestamp":"2026-12-10T09:05:01.000Z","severity":"warning","message":"Loop detected, stopping execution"}
+{"type":"error","timestamp":"2026-12-10T09:05:03.000Z","severity":"error","message":"[API Error: You have exhausted your daily quota on this model. (Status: RESOURCE_EXHAUSTED)]"}
+{"type":"result","timestamp":"2026-12-10T09:05:03.010Z","status":"error","error":{"type":"FatalError","message":"Quota exceeded for quota metric 'Gemini 2.5 Pro Requests'"},"stats":{"total_tokens":0,"input_tokens":0,"output_tokens":0,"cached":0,"input":0,"duration_ms":3010,"tool_calls":0}}

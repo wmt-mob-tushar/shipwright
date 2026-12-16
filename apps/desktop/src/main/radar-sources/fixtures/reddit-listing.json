@@ -1,0 +1,53 @@
+{
+  "kind": "Listing",
+  "data": {
+    "after": null,
+    "children": [
+      {
+        "kind": "t3",
+        "data": {
+          "id": "1h0a1",
+          "title": "I wish there was an app that splits receipts by item",
+          "selftext": "Every group dinner we spend 20 minutes splitting the bill. I would pay for an app that reads the receipt photo.",
+          "permalink": "/r/AppIdeas/comments/1h0a1/i_wish_there_was_an_app/",
+          "score": 412,
+          "num_comments": 96,
+          "created_utc": 1796860800,
+          "subreddit": "AppIdeas",
+          "over_18": false,
+          "stickied": false
+        }
+      },
+      {
+        "kind": "t3",
+        "data": {
+          "id": "1h0a2",
+          "title": "Weekly idea thread",
+          "selftext": "Post your ideas",
+          "permalink": "/r/AppIdeas/comments/1h0a2/weekly/",
+          "score": 5,
+          "num_comments": 40,
+          "created_utc": 1796860800,
+          "subreddit": "AppIdeas",
+          "over_18": false,
+          "stickied": true
+        }
+      },
+      {
+        "kind": "t3",
+        "data": {
+          "id": "1h0a3",
+          "title": "Somebody make a pet medication reminder shared with the vet",
+          "selftext": "Frustrating to track doses for two dogs.",
+          "permalink": "/r/SomebodyMakeThis/comments/1h0a3/pet_meds/",
+          "score": 188,
+          "num_comments": 31,
+          "created_utc": 1796774400,
+          "subreddit": "SomebodyMakeThis",
+          "over_18": false,
+          "stickied": false
+        }
+      }
+    ]
+  }
+}

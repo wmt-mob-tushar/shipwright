@@ -1,0 +1,11 @@
+# Android and mobile
+- **Lifecycle:** cold start, warm start, background and return, kill and relaunch, fresh install vs update, rotate, split screen, low memory, device restart. State, forms and scroll position should survive where users expect it.
+- **Network:** Wi-Fi, mobile data, slow, offline, loss during save or upload, switching networks. Check the message shown, retry, no duplicate submit, and queued data is not lost.
+- **Permissions:** first prompt, allow, deny, deny permanently, revoke while in use, approximate vs precise location, Android 13+ notifications and media. The app must explain, offer a way forward, and never crash or hang.
+- **Deep links:** cold start, app already running, logged out (asks for login, then lands on the target), wrong or expired ids, links that change state must not act without the current user's confirmation.
+- **Push notifications:** received in foreground, background and killed; tap opens the right screen; content matches; none after logout or for another account; preview hides sensitive data.
+- **Input:** keyboard covers fields or buttons, Next and Done keys, correct keyboard type, paste, autofill, IME languages, hardware Back at each step, gesture navigation, long press, double tap, swipe.
+- **Screens:** small and large phones, tablets, notches and cut-outs, portrait and landscape, large font and display size, dark mode, right-to-left. Critical flows in both orientations. Status bar and navigation bar must not overlap content.
+- **Device features:** camera, gallery, files, location, biometrics (enrolled and not enrolled), clipboard, calls and interruptions, low battery, storage full, date or time changed by hand.
+- **Non-functional:** app size, launch time, jank while scrolling, memory growth over a session, crashes and ANRs in logs.
+- Real devices catch touch latency, camera, GPS, push timing and battery behaviour that emulators miss. Never hard-code a device name in a test; guard anything platform-specific.

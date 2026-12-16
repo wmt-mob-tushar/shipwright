@@ -1,0 +1,44 @@
+{
+  "resultCount": 3,
+  "results": [
+    {
+      "trackId": 595068606,
+      "trackName": "Tab - The simple bill splitter",
+      "trackViewUrl": "https://apps.apple.com/us/app/tab-the-simple-bill-splitter/id595068606?uo=4",
+      "averageUserRating": 4.21792,
+      "userRatingCount": 1161,
+      "price": 0.0,
+      "formattedPrice": "Free",
+      "primaryGenreName": "Utilities",
+      "releaseDate": "2013-02-17T23:45:41Z",
+      "sellerName": "bring10, LLC",
+      "description": "Tab is the simple way to split a bill amongst friends. Snap a pic of the receipt and tap your items to claim them. Tax and tip are calculated for you. No more back-of-the-napkin algebra or typing in p"
+    },
+    {
+      "trackId": 6472703319,
+      "trackName": "SplitIt: Group Bill Splitter",
+      "trackViewUrl": "https://apps.apple.com/us/app/splitit-group-bill-splitter/id6472703319?uo=4",
+      "averageUserRating": 4.85422,
+      "userRatingCount": 830,
+      "price": 0.0,
+      "formattedPrice": "Free",
+      "primaryGenreName": "Finance",
+      "releaseDate": "2024-01-01T08:00:00Z",
+      "sellerName": "Feast Labs LLC",
+      "description": "SPLIT THE BILL, SHARE PHOTOS, & PAY / REQUEST FRIENDS\nSplit and share any expense \u2014 no more headaches from calculating totals and asking who got what.\n\u2022 Upload a receipt to begin splitting items with "
+    },
+    {
+      "trackId": 6795916065,
+      "trackName": "iSplit: Split Bills & Expenses",
+      "trackViewUrl": "https://apps.apple.com/us/app/isplit-split-bills-expenses/id6795916065?uo=4",
+      "averageUserRating": 4,
+      "userRatingCount": 1,
+      "price": 0.0,
+      "formattedPrice": "Free",
+      "primaryGenreName": "Finance",
+      "releaseDate": "2026-08-26T07:00:00Z",
+      "sellerName": "Izran Khan",
+      "description": "iSplit is the easiest way to share expenses with friends, roommates, travelers, and family, and stop stressing about who owes who. Built for groups that pay the way real people pay: someone covers the"
+    }
+  ]
+}

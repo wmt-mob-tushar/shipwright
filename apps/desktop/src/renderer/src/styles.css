@@ -1,0 +1,125 @@
+@import "tailwindcss";
+@import "@shipwright/tokens/theme.css";
+@source "../../../../../packages/tokens/src";
+@import "./lib/code.css";
+
+/* Native dropdowns follow the theme: the popup takes color-scheme from the page, and options get the surface
+   colours explicitly (Chromium on Linux otherwise paints a white menu in dark mode). */
+select {
+  color-scheme: inherit;
+}
+select option,
+select optgroup {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+}
+select optgroup {
+  color: var(--color-ink-3);
+}
+select option:disabled {
+  color: var(--color-ink-3);
+}
+
+/* Toasts (sonner) take the theme tokens instead of sonner's own white / pastel defaults, in both themes.
+   html + two attributes outranks sonner's [data-sonner-toaster][data-sonner-theme] rules wherever it injects them. */
+html [data-sonner-toaster][data-sonner-theme] {
+  --normal-bg: var(--color-surface);
+  --normal-border: var(--color-border);
+  --normal-text: var(--color-ink);
+  --success-bg: var(--color-qa-soft);
+  --success-border: var(--color-qa-line);
+  --success-text: var(--color-qa-ink);
+  --info-bg: var(--color-plan-soft);
+  --info-border: var(--color-border);
+  --info-text: var(--color-ink);
+  --warning-bg: var(--color-research-soft);
+  --warning-border: var(--color-border);
+  --warning-text: var(--color-research-ink);
+  --error-bg: var(--color-dev-soft);
+  --error-border: var(--color-dev-line);
+  --error-text: var(--color-dev-ink);
+  --gray1: var(--color-surface);
+  --gray2: var(--color-hover);
+  --gray4: var(--color-sunken);
+  --gray5: var(--color-border);
+  --gray12: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* A model call in flight: a dotted line flowing from the agent to the provider (components/Flow.tsx). */
+@keyframes sw-flow {
+  to {
+    stroke-dashoffset: -12;
+  }
+}
+.sw-flow {
+  animation: sw-flow 0.7s linear infinite;
+}
+/* The provider in use right now glows softly in its own colour. */
+@keyframes sw-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, currentColor 0%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 14px 2px color-mix(in oklab, currentColor 40%, transparent);
+  }
+}
+.sw-glow {
+  animation: sw-glow 1.8s ease-in-out infinite;
+}
+/*
+ * A live call: a short glowing pulse travels along its route (components/Flow.tsx LiveRoute and FlowLink, the
+ * provider routing tree and the orchestrator graph). Paths use pathLength=100, so the pulse is 12% of any route.
+ */
+@keyframes sw-comet {
+  from {
+    stroke-dashoffset: 112;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.sw-comet {
+  animation: sw-comet 2.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+/* A choice just picked: its check pops in (screens/app/workspace/Keys.tsx). */
+@keyframes sw-pop {
+  0% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.sw-pop {
+  animation: sw-pop 0.28s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
+}
+/* The next question slides in after Submit. */
+@keyframes sw-enter {
+  from {
+    transform: translateX(16px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.sw-enter {
+  animation: sw-enter 0.25s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sw-flow,
+  .sw-comet,
+  .sw-glow,
+  .sw-pop,
+  .sw-enter {
+    animation: none;
+  }
+}

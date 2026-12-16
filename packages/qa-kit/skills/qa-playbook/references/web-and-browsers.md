@@ -1,0 +1,6 @@
+# Web and browsers
+- **Engines:** Chrome shares its engine with Edge, Opera and Brave. Safari (WebKit) and Firefox (Gecko) expose the real differences. A bundled WebKit build is not real Safari: do not claim Safari coverage from it. Mobile browsers are separate targets (viewport, touch, CSS). Spend effort by real traffic share.
+- **Common differences:** third-party and partitioned cookies in iframes, `<input type="date">`, clipboard, `scroll-behavior`, `backdrop-filter`, `<dialog>`, view transitions, animation timing.
+- **Browser behaviour to test:** Back and Forward after submit, refresh mid-flow, duplicate tabs, deep URLs while logged out, session expiry in another tab, form resubmission, browser zoom 200%, responsive breakpoints, print where offered, file upload and download.
+- **Locators:** role > label > test id > CSS. Text and label match substrings by default, so use exact matching when labels share words. Scope by region or row when a name repeats. Avoid layout selectors. Never synchronise with fixed sleeps: wait for an element, state or response.
+- **Script structure:** page objects return locators or state and the test asserts; each test is independent and owns its data; a fresh browser context does not isolate server-side accounts or orders.

@@ -1,0 +1,4 @@
+{"role":"assistant","content":"I'll list the folder first.","tool_calls":[{"type":"function","id":"tool_Ls01","function":{"name":"Shell","arguments":"{\"command\":\"ls lib\"}"}}]}
+{"role":"tool","tool_call_id":"tool_Ls01","content":"main.dart\nscreens"}
+{"role":"meta","type":"turn.step.retrying","failed_attempt":1,"next_attempt":2,"max_attempts":3,"delay_ms":2000,"error_name":"APIStatusError","error_message":"Too many requests","status_code":429}
+{"role":"assistant","content":"lib has main.dart and a screens folder."}

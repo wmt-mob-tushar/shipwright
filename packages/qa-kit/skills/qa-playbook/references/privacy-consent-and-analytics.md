@@ -1,0 +1,4 @@
+# Privacy, consent and analytics
+- **Consent:** test every state: no interaction, accepted, rejected, partly accepted, withdrawn. Violations hide in the "no interaction" and "rejected" states. Prove the outcome (cookies set, scripts loaded, requests sent), not the banner UI. Check regional rules (GDPR opt-in, CCPA opt-out and GPC). Legal wording needs human review.
+- **Personal data:** collected only where needed; export and account deletion work; not in logs, URLs or third-party requests. AI features disclose that users are talking to AI where required.
+- **Analytics:** the proof that an event was sent is the outgoing request, not the DOM or `dataLayer`. Check the event name **and** every required parameter and type against the tracking plan. Purchases must not be double counted (browser and server share one event id). Trigger with real actions and wait on the request.

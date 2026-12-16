@@ -1,0 +1,14 @@
+{
+  "kind": "youtube#videoListResponse",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "id": "abc123XYZ00",
+      "statistics": {
+        "viewCount": "125000",
+        "likeCount": "4000",
+        "commentCount": "830"
+      }
+    }
+  ]
+}

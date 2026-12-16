@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipwright Docs Viewer</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef0f3);--mute:light-dark(#4b525c,#a8afb9);--rule:light-dark(#dfe2e6,#2a3038);--panel:light-dark(#f4f6f8,#161b22);--blue:light-dark(#0a5cff,#5b93ff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif}
+.sitebar{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding:10px max(5vw,16px);background:var(--ink);color:var(--bg);font-size:14px}
+.sitebar a{color:var(--bg);text-decoration:none;opacity:.85}.sitebar a:hover{opacity:1;text-decoration:underline}.sitebar b{margin-right:8px}
+main{max-width:980px;margin:0 auto;padding:32px max(4vw,16px) 64px}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:800}
+h2{font-size:26px;font-weight:800;margin-top:40px;border-top:1px solid var(--rule);padding-top:20px}
+h3{font-size:19px;font-weight:800;margin-top:28px}
+a{color:var(--blue)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:14px 0;display:block;overflow-x:auto}
+th{text-align:left;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--rule);padding:8px 10px 8px 0;vertical-align:top}
+code{background:var(--panel);padding:1px 5px;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+pre{background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:14px;overflow-x:auto}
+pre code{background:none;padding:0}
+#doc img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:8px}
+blockquote{border-left:4px solid var(--rule);margin:0;padding:4px 14px;color:var(--mute)}
+#status{color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="sitebar"><b>Shipwright research</b><a href="index.html">Platform doc</a><a href="view.html?f=PLATFORM.md">Markdown version</a><a href="view.html?f=UI-SPEC-PENCIL.md">Pencil UI spec</a><a href="view.html?f=build%2FREADME.md">Build docs</a><a href="view.html?f=sessions%2F2026-12-09.md">Session log</a><a href="view.html?f=research%2Fagentic-landscape.md">Agentic landscape</a><a href="view.html?f=research%2Fagent-orchestrator.md">Agent Orchestrator</a></div>
+<main><p id="status">Loading…</p><article id="doc"></article></main>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>
+{
+const ALLOWED=["PLATFORM.md", "UI-SPEC-PENCIL.md", "build/README.md", "build/01-tech-stack.md", "build/02-architecture.md", "build/03-screen-map.md", "build/04-session-manager.md", "build/05-data-model.md", "build/06-integrations.md", "build/07-security.md", "build/08-dev-setup.md", "build/09-roadmap.md", "build/10-team-library.md", "build/11-orchestrator.md", "build/12-tokens-and-cache.md", "build/13-dark-design-gap.md", "sessions/2026-12-09.md", "research/agentic-landscape.md", "research/agent-orchestrator.md", "research/agent-orchestrator-review.md"];
+const f=new URLSearchParams(location.search).get('f')||'PLATFORM.md';
+const status=document.getElementById('status');
+if(!ALLOWED.includes(f)){status.textContent='Unknown document.';}
+else{
+document.title=f.replace('.md','')+' – Shipwright';
+fetch(f).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(md=>{
+document.getElementById('doc').innerHTML=marked.parse(md);
+const base=f.includes('/')?f.slice(0,f.lastIndexOf('/')+1):'';
+document.querySelectorAll('#doc a[href]').forEach(a=>{const href=a.getAttribute('href');if(/^[a-z]+:|^#/.test(href))return;const [path,hash]=href.split('#');if(!path.endsWith('.md'))return;const parts=(base+path).split('/');const out=[];for(const p of parts){if(p==='..')out.pop();else if(p&&p!=='.')out.push(p)}const target=out.join('/');if(ALLOWED.includes(target))a.setAttribute('href','view.html?f='+encodeURIComponent(target)+(hash?'#'+hash:''));});
+document.querySelectorAll('#doc img[src]').forEach(img=>{const src=img.getAttribute('src');if(/^[a-z]+:|^\//.test(src))return;img.setAttribute('src',base+src);img.loading='lazy';});
+status.remove();
+}).catch(()=>{status.textContent='Could not load '+f+'. Open this site through the local server (bun run site), not by double-clicking the file.';});
+}
+}
+</script>
+</body>
+</html>

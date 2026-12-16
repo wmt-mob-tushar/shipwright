@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-theme-pref="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-J6mHh+VSlSFh6aqxnpsVxNz8xsPl6ejccY+njwFjHkM='; img-src 'self' data: shipwright-design:; frame-src http://localhost:* http://127.0.0.1:* https:; style-src 'self' 'unsafe-inline'; font-src 'self' data:" />
+    <title>Shipwright</title>
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <!-- Appearance: sets data-theme before the first paint (see packages/tokens/src/boot.ts). -->
+    <script>(function(){var p;try{p=localStorage.getItem('shipwright.theme')}catch(e){}var d=p==='light'?'light':p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):'dark';document.documentElement.setAttribute('data-theme',d);document.documentElement.setAttribute('data-theme-pref',p==='light'||p==='system'?p:'dark')})()</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

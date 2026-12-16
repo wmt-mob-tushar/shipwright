@@ -1,0 +1,69 @@
+/*
+ * Code surfaces (Workspace viewer, diffs, document code blocks and the document editor) use GitHub's own
+ * palettes: github-light in the light theme, github-dark-default in the dark one. Shiki gives every token
+ * both colours as --shiki-light / --shiki-dark; .code-tok picks the one for the current mode.
+ */
+:root,
+[data-theme="light"] {
+  --code-bg: #ffffff;
+  --code-fg: #1f2328;
+  --code-gutter: #6e7781;
+  --code-gutter-bg: #ffffff;
+  --code-line-hover: #f6f8fa;
+  --code-border: #d1d9e0;
+  --code-hunk-bg: #ddf4ff;
+  --code-hunk-fg: #59636e;
+  --code-add-bg: #dafbe1;
+  --code-add-gutter: #aceebb;
+  --code-add-fg: #1f2328;
+  --code-add-mark: #1a7f37;
+  --code-del-bg: #ffebe9;
+  --code-del-gutter: #ffcecb;
+  --code-del-fg: #1f2328;
+  --code-del-mark: #cf222e;
+  --code-inline-bg: rgba(129, 139, 152, 0.12);
+  --code-selection: rgba(84, 174, 255, 0.4);
+}
+
+[data-theme="dark"] {
+  /* GitHub dark token colours on the design's warm near-black instead of GitHub's blue-black. */
+  --code-bg: #0e0e10;
+  --code-fg: #e6edf3;
+  --code-gutter: #6e6d74;
+  --code-gutter-bg: #0e0e10;
+  --code-line-hover: #19191c;
+  --code-border: #2b2b30;
+  --code-hunk-bg: rgba(56, 139, 253, 0.1);
+  --code-hunk-fg: #9198a1;
+  --code-add-bg: rgba(46, 160, 67, 0.15);
+  --code-add-gutter: rgba(63, 185, 80, 0.3);
+  --code-add-fg: #e6edf3;
+  --code-add-mark: #3fb950;
+  --code-del-bg: rgba(248, 81, 73, 0.1);
+  --code-del-gutter: rgba(248, 81, 73, 0.3);
+  --code-del-fg: #e6edf3;
+  --code-del-mark: #f85149;
+  --code-inline-bg: rgba(101, 108, 118, 0.2);
+  --code-selection: rgba(56, 139, 253, 0.4);
+}
+
+.code-surface {
+  background: var(--code-bg);
+  color: var(--code-fg);
+  font-family: var(--font-mono);
+  font-feature-settings:
+    "liga" 0,
+    "calt" 0;
+  font-variant-ligatures: none;
+  tab-size: 4;
+}
+.code-surface ::selection {
+  background: var(--code-selection);
+}
+
+.code-tok {
+  color: var(--shiki-light);
+}
+[data-theme="dark"] .code-tok {
+  color: var(--shiki-dark);
+}

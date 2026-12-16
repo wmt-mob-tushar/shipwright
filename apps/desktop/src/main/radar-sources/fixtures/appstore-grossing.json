@@ -1,0 +1,114 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "im:name": {
+          "label": "MileIQ: Mileage Tracker & Log"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "id": {
+          "label": "https://apps.apple.com/us/app/mileiq-mileage-tracker-log/id578830929?uo=2",
+          "attributes": {
+            "im:id": "578830929",
+            "im:bundleId": "com.mobiledatalabs.goiq"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6015",
+            "term": "Finance",
+            "scheme": "https://apps.apple.com/us/genre/ios-finance/id6015?uo=2",
+            "label": "Finance"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2013-01-15T00:00:00-07:00",
+          "attributes": {
+            "label": "January 15, 2013"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "TradingView: Track All Markets"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "id": {
+          "label": "https://apps.apple.com/us/app/tradingview-track-all-markets/id1205990992?uo=2",
+          "attributes": {
+            "im:id": "1205990992",
+            "im:bundleId": "com.tradingview.tradingviewapp"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6015",
+            "term": "Finance",
+            "scheme": "https://apps.apple.com/us/genre/ios-finance/id6015?uo=2",
+            "label": "Finance"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2017-04-24T04:29:54-07:00",
+          "attributes": {
+            "label": "April 24, 2017"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Rocket Money - Bills & Budgets"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "id": {
+          "label": "https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675?uo=2",
+          "attributes": {
+            "im:id": "1130616675",
+            "im:bundleId": "com.truebill.truebillnative"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6015",
+            "term": "Finance",
+            "scheme": "https://apps.apple.com/us/genre/ios-finance/id6015?uo=2",
+            "label": "Finance"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2016-07-05T15:01:56-07:00",
+          "attributes": {
+            "label": "July 5, 2016"
+          }
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-10T01:06:27-07:00"
+    },
+    "title": {
+      "label": "iTunes Store: Top Grossing"
+    },
+    "id": {
+      "label": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=5/genre=6015/json"
+    }
+  }
+}

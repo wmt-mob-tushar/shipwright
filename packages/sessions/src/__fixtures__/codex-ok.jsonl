@@ -1,0 +1,6 @@
+{"type": "thread.started", "thread_id": "01a25565-6590-7d01-921b-a387d97d3c54"}
+{"type": "turn.started"}
+{"type": "item.completed", "item": {"id": "item_0", "type": "reasoning", "text": "Plan the reply."}}
+{"type": "item.completed", "item": {"id": "item_1", "type": "command_execution", "command": "bash -lc 'flutter analyze'", "aggregated_output": "No issues found!", "exit_code": 0, "status": "completed"}}
+{"type": "item.completed", "item": {"id": "item_2", "type": "agent_message", "text": "pong"}}
+{"type": "turn.completed", "usage": {"input_tokens": 31970, "cached_input_tokens": 24000, "output_tokens": 11}}

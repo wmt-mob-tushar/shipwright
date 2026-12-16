@@ -1,0 +1,298 @@
+{
+  "version": "2026.12.1",
+  "synced": "2026-12-01",
+  "note": "Bundled catalogue of App Store Review Guidelines sections and Google Play policy areas that a mobile app is usually rejected on. Rule ids are the guideline numbers (Apple) or a stable play-* id (Google). Always confirm with the official pages before submitting.",
+  "sources": {
+    "apple": "https://developer.apple.com/app-store/review/guidelines/",
+    "google": "https://support.google.com/googleplay/android-developer/answer/16810878"
+  },
+  "sections": [
+    { "platform": "apple", "id": "1", "title": "Safety" },
+    { "platform": "apple", "id": "2", "title": "Performance" },
+    { "platform": "apple", "id": "3", "title": "Business" },
+    { "platform": "apple", "id": "4", "title": "Design" },
+    { "platform": "apple", "id": "5", "title": "Legal and privacy" },
+    { "platform": "google", "id": "privacy", "title": "Privacy and Data safety" },
+    { "platform": "google", "id": "account", "title": "Account deletion" },
+    { "platform": "google", "id": "billing", "title": "Monetization and billing" },
+    { "platform": "google", "id": "permissions", "title": "Permissions" },
+    { "platform": "google", "id": "target", "title": "Target API and technical" },
+    { "platform": "google", "id": "listing", "title": "Store listing" }
+  ],
+  "rules": [
+    {
+      "id": "1.2",
+      "platform": "apple",
+      "section": "1",
+      "title": "User-generated content can be reported, blocked and filtered",
+      "check": "agent",
+      "route": "mobile-dev"
+    },
+    {
+      "id": "1.4.1",
+      "platform": "apple",
+      "section": "1",
+      "title": "Health or medical claims are accurate and say how they are measured",
+      "check": "agent",
+      "route": "marketing"
+    },
+    {
+      "id": "1.5",
+      "platform": "apple",
+      "section": "1",
+      "title": "A support URL with a way to contact you",
+      "check": "agent",
+      "route": "marketing"
+    },
+    {
+      "id": "1.6",
+      "platform": "apple",
+      "section": "1",
+      "title": "User data is protected in transit and at rest",
+      "check": "agent",
+      "route": "mobile-dev"
+    },
+    {
+      "id": "2.1",
+      "platform": "apple",
+      "section": "2",
+      "title": "Reviewer can sign in with a demo account",
+      "check": "manual",
+      "route": "you",
+      "hint": "Create a demo account with sample data and add it to App Review Information in App Store Connect."
+    },
+    {
+      "id": "2.3",
+      "platform": "apple",
+      "section": "2",
+      "title": "Metadata and screenshots show the app in use",
+      "check": "agent",
+      "route": "marketing"
+    },
+    {
+      "id": "2.5.4",
+      "platform": "apple",
+      "section": "2",
+      "title": "Background modes are used only for their intended purpose",
+      "check": "script",
+      "route": "mobile-dev",
+      "script": "background-modes"
+    },
+    {
+      "id": "3.1.1",
+      "platform": "apple",
+      "section": "3",
+      "title": "Digital goods and features use in-app purchase",
+      "check": "agent",
+      "route": "mobile-dev"
+    },
+    {
+      "id": "3.1.2",
+      "platform": "apple",
+      "section": "3",
+      "title": "Subscriptions show price, term, auto-renew, Restore, Terms and Privacy",
+      "check": "agent",
+      "route": "mobile-dev"
+    },
+    {
+      "id": "4.2",
+      "platform": "apple",
+      "section": "4",
+      "title": "More than a repackaged website: native features and lasting value",
+      "check": "agent",
+      "route": "store"
+    },
+    {
+      "id": "4.8",
+      "platform": "apple",
+      "section": "4",
+      "title": "Sign in with Apple offered next to other third-party logins",
+      "check": "script",
+      "route": "mobile-dev",
+      "script": "apple-login"
+    },
+    {
+      "id": "5.1.1(i)",
+      "platform": "apple",
+      "section": "5",
+      "title": "Privacy policy link in the app and in App Store Connect",
+      "check": "agent",
+      "route": "mobile-dev"
+    },
+    {
+      "id": "5.1.1(ii)",
+      "platform": "apple",
+      "section": "5",
+      "title": "Every permission request has a purpose string in Info.plist",
+      "check": "script",
+      "route": "mobile-dev",
+      "script": "usage-strings"
+    },
+    {
+      "id": "5.1.1(v)",
+      "platform": "apple",
+      "section": "5",
+      "title": "Accounts can be deleted inside the app",
+      "check": "script",
+      "route": "mobile-dev",
+      "script": "account-deletion"
+    },
+    {
+      "id": "5.1.2",
+      "platform": "apple",
+      "section": "5",
+      "title": "Privacy labels match every SDK that collects data",
+      "check": "agent",
+      "route": "store"
+    },
+    {
+      "id": "5.1.2-manifest",
+      "platform": "apple",
+      "section": "5",
+      "title": "Privacy manifest declares the required-reason APIs",
+      "check": "script",
+      "route": "mobile-dev",
+      "script": "privacy-manifest"
+    },
+    {
+      "id": "5.1.4",
+      "platform": "apple",
+      "section": "5",
+      "title": "Apps for kids have no third-party analytics or ads",
+      "check": "agent",
+      "route": "store"
+    },
+    {
+      "id": "play-data-safety",
+      "platform": "google",
+      "section": "privacy",
+      "title": "Data safety form matches the SDKs",
+      "check": "agent",
+      "route": "store"
+    },
+    {
+      "id": "play-privacy-policy",
+      "platform": "google",
+      "section": "privacy",
+      "title": "Privacy policy URL in Play Console and inside the app",
+      "check": "agent",
+      "route": "mobile-dev"
+    },
+    {
+      "id": "play-disclosure",
+      "platform": "google",
+      "section": "privacy",
+      "title": "Prominent disclosure before collecting personal or sensitive data",
+      "check": "agent",
+      "route": "mobile-dev"
+    },
+    {
+      "id": "play-account-deletion",
+      "platform": "google",
+      "section": "account",
+      "title": "In-app account deletion",
+      "check": "script",
+      "route": "mobile-dev",
+      "script": "account-deletion"
+    },
+    {
+      "id": "play-account-deletion-web",
+      "platform": "google",
+      "section": "account",
+      "title": "A web link where users can ask to delete their account",
+      "check": "agent",
+      "route": "marketing"
+    },
+    {
+      "id": "play-billing",
+      "platform": "google",
+      "section": "billing",
+      "title": "Digital goods use Google Play Billing",
+      "check": "agent",
+      "route": "mobile-dev"
+    },
+    {
+      "id": "play-subscriptions",
+      "platform": "google",
+      "section": "billing",
+      "title": "Subscription offer shows price, period, renewal and how to cancel",
+      "check": "agent",
+      "route": "mobile-dev"
+    },
+    {
+      "id": "play-permissions",
+      "platform": "google",
+      "section": "permissions",
+      "title": "No restricted permissions without an approved use (SMS, call log, all files, background location)",
+      "check": "script",
+      "route": "mobile-dev",
+      "script": "sensitive-permissions"
+    },
+    {
+      "id": "play-photo-picker",
+      "platform": "google",
+      "section": "permissions",
+      "title": "Photo and video permissions only when core; otherwise the system photo picker",
+      "check": "script",
+      "route": "mobile-dev",
+      "script": "photo-permissions"
+    },
+    {
+      "id": "play-target-sdk",
+      "platform": "google",
+      "section": "target",
+      "title": "targetSdk meets Play's current requirement",
+      "check": "script",
+      "route": "mobile-dev",
+      "script": "target-sdk",
+      "minTargetSdk": 36
+    },
+    {
+      "id": "play-listing",
+      "platform": "google",
+      "section": "listing",
+      "title": "Listing text fits the limits and makes no misleading claims",
+      "check": "script",
+      "route": "marketing",
+      "script": "listing-limits"
+    },
+    {
+      "id": "play-content-rating",
+      "platform": "google",
+      "section": "listing",
+      "title": "Content rating questionnaire is complete",
+      "check": "manual",
+      "route": "you",
+      "hint": "Only you can submit it, in Play Console > Policy > App content."
+    },
+    {
+      "id": "play-target-audience",
+      "platform": "google",
+      "section": "listing",
+      "title": "Target audience and content declared (Families policy if kids)",
+      "check": "manual",
+      "route": "you",
+      "hint": "Play Console > Policy > App content > Target audience and content."
+    }
+  ],
+  "changes": [
+    {
+      "platform": "google",
+      "since": "2026-08",
+      "title": "New apps and updates must target Android 16 (API level 36)",
+      "rules": ["play-target-sdk"]
+    },
+    {
+      "platform": "google",
+      "since": "2025",
+      "title": "Photo and video permissions: apps must use the system photo picker unless photos are core to the app",
+      "rules": ["play-photo-picker"]
+    },
+    {
+      "platform": "apple",
+      "since": "2024-05",
+      "title": "Privacy manifests: required-reason APIs must be declared in PrivacyInfo.xcprivacy",
+      "rules": ["5.1.2-manifest"]
+    }
+  ]
+}

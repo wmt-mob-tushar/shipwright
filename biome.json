@@ -1,0 +1,16 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+  "files": {
+    "includes": ["**", "!**/node_modules", "!**/out", "!**/dist", "!docs/**", "!**/*.gen.ts", "!packages/qa-kit/vendor/**", "!packages/device/src/audit/**", "!packages/qa-kit/skills/**", "!apps/desktop/src/renderer/index.html"]
+  },
+  "formatter": { "indentStyle": "space", "indentWidth": 2, "lineWidth": 120 },
+  "javascript": { "formatter": { "quoteStyle": "single" } },
+  "linter": {
+    "rules": {
+      "recommended": true,
+      "suspicious": { "noExplicitAny": "warn" },
+      "style": { "noNonNullAssertion": "off" },
+      "a11y": { "noLabelWithoutControl": { "level": "error", "options": { "inputComponents": ["Select"] } } }
+    }
+  }
+}

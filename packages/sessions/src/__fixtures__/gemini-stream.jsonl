@@ -1,0 +1,7 @@
+{"type":"init","timestamp":"2026-12-10T09:00:00.000Z","session_id":"6f1c2a9e-3b7d-4e21-9a55-0c8d2b1e7f40","model":"gemini-2.5-flash"}
+{"type":"message","timestamp":"2026-12-10T09:00:00.010Z","role":"user","content":"Read pubspec.yaml and reply with the package name"}
+{"type":"tool_use","timestamp":"2026-12-10T09:00:01.200Z","tool_name":"read_file","tool_id":"read_file-1","parameters":{"absolute_path":"/work/app/pubspec.yaml"}}
+{"type":"tool_result","timestamp":"2026-12-10T09:00:01.260Z","tool_id":"read_file-1","status":"success","output":"name: pantrypal\nversion: 1.0.0"}
+{"type":"message","timestamp":"2026-12-10T09:00:02.100Z","role":"assistant","content":"The package ","delta":true}
+{"type":"message","timestamp":"2026-12-10T09:00:02.140Z","role":"assistant","content":"is pantrypal.","delta":true}
+{"type":"result","timestamp":"2026-12-10T09:00:02.300Z","status":"success","stats":{"total_tokens":8417,"input_tokens":8392,"output_tokens":25,"cached":6120,"input":2272,"duration_ms":2290,"tool_calls":1}}

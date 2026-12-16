@@ -1,0 +1,4 @@
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{4b8c3a1 #42 type=standard A=10192:com.example.pantry U=0 visible=true mode=fullscreen translucent=false sz=1}
+  mResumedActivity: ActivityRecord{9f1e2d3 u0 com.example.pantry/.MainActivity t42}

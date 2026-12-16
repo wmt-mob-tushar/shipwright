@@ -1,0 +1,11 @@
+# Test design and planning
+- **Risk = Impact × Probability**, each scored 1 to 5. Impact: 5 money, data breach, legal or safety; 4 major feature or data corruption; 3 workflow disrupted with a workaround; 2 cosmetic; 1 internal only. Probability rises with recent changes, complexity, weak coverage and past bugs. Test the highest risk deepest and reassess after changes and incidents.
+- **Plan:** map every requirement to at least one test; the list of requirements with **no** test is the key output. State scope, out of scope, data, environment, and entry and exit criteria (all high-risk areas covered, no open P0/P1, no unexplained gaps). Leave 20 to 30% of the time for retesting bugs.
+- **Case anatomy:** title (feature, scenario, outcome), preconditions, discrete steps, one observable expected result per step, concrete test data.
+- **Reject vague steps:** "works", "looks right", "is fine", "some data", "wait a bit", "test the X". Name the exact element, value, message, count or time limit. One case per business rule; do not fold valid, expired and used into one case.
+- **Techniques:** equivalence classes, boundary values, decision tables for rule combinations, state transitions, pairwise for many options, error guessing, negative and role-based variants.
+- **Generating cases:** requirements, then risks and assumptions, then a coverage matrix, then scenarios, then how each is verified. If every scenario is a happy path the matrix is incomplete. Never invent endpoints, selectors or fields; check they exist. Consolidate cases that differ only trivially.
+- **Coverage:** code coverage shows what ran, not what was checked. Branches matter more than lines, and gaps matter by risk. Two tests touching the same code can still check different things.
+- **Curation:** redundant, obsolete and low-value are different. Propose removals with evidence (which test replaces it); a human approves. Never bulk delete.
+- **Automate by value:** stable, frequent smoke and regression cases first; keep one-off, exploratory and fast-changing flows manual.
+- **Unit level (when reviewing code):** test behaviour not implementation, keep tests fast, isolated and deterministic, arrange-act-assert, descriptive names. Ask "how will we test this?" at design time.

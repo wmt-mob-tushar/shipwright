@@ -1,0 +1,2 @@
+{"type": "session_meta", "payload": {"id": "01a25565-6590-7d01-921b-a387d97d3c54"}}
+{"timestamp": "2026-12-08T11:24:02.366Z", "type": "event_msg", "payload": {"type": "token_count", "info": {"total_token_usage": {"input_tokens": 31970, "cached_input_tokens": 0, "output_tokens": 11, "total_tokens": 31981}}, "rate_limits": {"limit_id": "codex", "primary": {"used_percent": 12.0, "window_minutes": 300, "resets_at": 1796746518}, "secondary": {"used_percent": 3.0, "window_minutes": 10080, "resets_at": 1796896108}, "plan_type": "plus"}}}

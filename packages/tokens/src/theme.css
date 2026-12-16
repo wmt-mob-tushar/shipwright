@@ -1,0 +1,213 @@
+/*
+ * Shipwright design tokens, taken from the Pencil document variables (pencil-new.pen).
+ * GENERATED from palette.ts by `bun packages/tokens/scripts/build-theme.ts`. Do not edit by hand.
+ * Do not add colours in components; add them to palette.ts and re-run the script.
+ */
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+
+@theme {
+  --font-sans: "Geist Variable", "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", "Geist Mono", ui-monospace, monospace;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 5px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-2xl: 10px;
+
+  /* Type scale from the Pencil frames. Pencil sets Geist at its natural line height (about 1.3),
+     so every size carries the exact line box the frames measure: 12px text sits on 16px. */
+  --text-2xs: 10px;
+  --text-2xs--line-height: 13px;
+  --text-xs: 11px;
+  --text-xs--line-height: 14px;
+  --text-sm: 12px;
+  --text-sm--line-height: 16px;
+  --text-md: 13px;
+  --text-md--line-height: 17px;
+  --text-base: 14px;
+  --text-base--line-height: 18px;
+  --text-lg: 15px;
+  --text-lg--line-height: 20px;
+  --text-xl: 20px;
+  --text-xl--line-height: 26px;
+  --text-xl--letter-spacing: -0.3px;
+  --text-2xl: 22px;
+  --text-2xl--line-height: 28px;
+  --text-2xl--letter-spacing: -0.4px;
+  --text-kpi: 26px;
+  --text-kpi--line-height: 34px;
+  --text-kpi--letter-spacing: -0.6px;
+}
+
+/* Colours are always emitted, so code can read any of them with var(--color-*) or getComputedStyle. */
+@theme static {
+  --color-bg: #f5f4ef;
+  --color-surface: #ffffff;
+  --color-sunken: #eeede7;
+  --color-hover: #fbfaf7;
+  --color-glass: #ffffffe6;
+  --color-code-bg: #17171b;
+  --color-border: #e3e1d9;
+  --color-border-strong: #cfccc2;
+  --color-ink: #17171b;
+  --color-ink-2: #55555d;
+  --color-ink-3: #69696e;
+  --color-on-ink: #ffffff;
+  --color-research: #935f00;
+  --color-research-soft: #fbf1dc;
+  --color-research-tint: #fffbf2;
+  --color-research-ink: #8a5a00;
+  --color-plan: #2a5bd7;
+  --color-plan-soft: #e6edfc;
+  --color-plan-tint: #f7f9fe;
+  --color-dev: #c1362a;
+  --color-dev-soft: #fbe7e4;
+  --color-dev-tint: #fffaf9;
+  --color-dev-ink: #8f2219;
+  --color-dev-line: #e9b9b3;
+  --color-qa: #147943;
+  --color-qa-soft: #e2f3e9;
+  --color-qa-ink: #0f5c33;
+  --color-qa-line: #bfe3ce;
+  --color-ship: #17171b;
+  --color-backend: #5b5bd6;
+  --color-backend-soft: #ececfb;
+  --color-mkt: #b83a72;
+  --color-mkt-soft: #fbe7f0;
+  --color-mkt-tint: #fff8fb;
+  --color-mkt-line: #e9b8cf;
+  --color-devops-soft: #e4e3de;
+  --color-claude: #a24d27;
+  --color-claude-soft: #f3e3d6;
+  --color-claude-chip: #f7ebe1;
+  --color-claude-ink: #8a3e1a;
+  --color-scrim: #17171b73;
+  --color-night: #0f1220;
+  --color-night-2: #181c2e;
+  --color-night-3: #252a40;
+  --color-night-line: #2e3450;
+  --color-night-ink: #cdd3e6;
+  --color-term-bright: #f6f5f0;
+  --color-term-ink: #e9e7df;
+  --color-term-ink-2: #c9c7bf;
+  --color-term-ink-3: #9a988f;
+  --color-term-faint: #84827c;
+  --color-term-raised: #2a2a30;
+  --color-term-raised-2: #34343b;
+  --color-term-green: #8fd3a8;
+  --color-term-amber: #d9a441;
+  --color-term-red: #ff8a80;
+  --color-term-red-2: #ffb3ab;
+  --color-term-blue: #9db8f5;
+  --color-term-claude: #e8a27c;
+
+  --shadow-pop: 0 8px 24px #17171B22;
+  --shadow-modal: 0 24px 60px #17171B40;
+}
+
+:root {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #111113;
+  --color-surface: #19191c;
+  --color-sunken: #232327;
+  --color-hover: #1e1e22;
+  --color-glass: #19191ce6;
+  --color-code-bg: #0b0b0d;
+  --color-border: #2b2b30;
+  --color-border-strong: #3b3b42;
+  --color-ink: #eceae3;
+  --color-ink-2: #a6a49d;
+  --color-ink-3: #8a8991;
+  --color-on-ink: #17171b;
+  --color-research: #e6a63a;
+  --color-research-soft: #33280f;
+  --color-research-tint: #231d10;
+  --color-research-ink: #f2c46b;
+  --color-plan: #6f97f7;
+  --color-plan-soft: #1b2643;
+  --color-plan-tint: #171f31;
+  --color-dev: #f0695b;
+  --color-dev-soft: #3a1c19;
+  --color-dev-tint: #221615;
+  --color-dev-ink: #f5a79e;
+  --color-dev-line: #6b302b;
+  --color-qa: #3cc27a;
+  --color-qa-soft: #14301f;
+  --color-qa-ink: #8ee0b1;
+  --color-qa-line: #275c3e;
+  --color-ship: #eceae3;
+  --color-backend: #a58bf0;
+  --color-backend-soft: #2a2140;
+  --color-mkt: #e86ba3;
+  --color-mkt-soft: #3a1b29;
+  --color-mkt-tint: #24161d;
+  --color-mkt-line: #6a2d49;
+  --color-devops-soft: #2c2c31;
+  --color-claude: #e8946a;
+  --color-claude-soft: #3a2519;
+  --color-claude-chip: #33231a;
+  --color-claude-ink: #f2b48f;
+  --color-scrim: #00000099;
+
+  --shadow-pop: 0 8px 24px #00000066;
+  --shadow-modal: 0 24px 60px #00000080;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  /* Geist's natural line height, as in the frames (text without a size class inherits it). */
+  line-height: 1.3;
+  -webkit-font-smoothing: antialiased;
+  /* Unhinted outlines with subpixel positioning: on Linux, Chromium's hinting makes Geist look
+     heavier and wider than the design renders it. */
+  text-rendering: geometricPrecision;
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-plan);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-plan) 35%, transparent);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-strong);
+  border-radius: 10px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-ink-3);
+}

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en-US" xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:www.producthunt.com,2005:/feed</id>
+  <link rel="alternate" type="text/html" href="https://www.producthunt.com"/>
+  <link rel="self" type="application/atom+xml" href="https://www.producthunt.com/feed"/>
+  <title>Product Hunt — The best new products, every day</title>
+  <updated>2026-12-10T00:01:00-08:00</updated>
+  <entry>
+    <id>tag:www.producthunt.com,2005:Post/1352551</id>
+    <published>2026-12-09T08:35:46-08:00</published>
+    <updated>2026-12-10T01:04:26-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/encore-3"/>
+    <title>Encore</title>
+    <content type="html">          &lt;p&gt;
+            Let your agent ship to production in your own cloud
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/encore-3?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1352551?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    
+  </entry>
+<entry>
+    <id>tag:www.producthunt.com,2005:Post/1353406</id>
+    <published>2026-12-09T22:01:27-08:00</published>
+    <updated>2026-12-10T01:04:20-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/writesonic-2"/>
+    <title>AI Search Console by Writesonic</title>
+    <content type="html">          &lt;p&gt;
+            Search Console for ChatGPT: from mention to conversion
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1353406?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    
+  </entry>
+<entry>
+    <id>tag:www.producthunt.com,2005:Post/1351541</id>
+    <published>2026-12-08T23:00:11-08:00</published>
+    <updated>2026-12-10T00:47:52-08:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.producthunt.com/products/nothing-phone-3"/>
+    <title>Nothing Ear (note)</title>
+    <content type="html">          &lt;p&gt;
+            Earbuds with a charging case that records meetings
+          &lt;/p&gt;
+          &lt;p&gt;
+            &lt;a href="https://www.producthunt.com/products/nothing-phone-3?utm_campaign=producthunt-atom-posts-feed&amp;amp;utm_medium=rss-feed&amp;amp;utm_source=producthunt-atom-posts-feed"&gt;Discussion&lt;/a&gt;
+            |
+            &lt;a href="https://www.producthunt.com/r/p/1351541?app_id=339"&gt;Link&lt;/a&gt;
+          &lt;/p&gt;
+</content>
+    
+  </entry>
+</feed>

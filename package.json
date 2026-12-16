@@ -1,0 +1,25 @@
+{
+  "name": "shipwright",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "cd apps/desktop && bun run dev",
+    "build": "cd apps/desktop && bun run build",
+    "package": "cd apps/desktop && bun run package",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "cd apps/desktop && bun run test:e2e",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "site": "bunx serve docs -l 4800"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "^24.9.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "trustedDependencies": ["electron", "esbuild"]
+}
